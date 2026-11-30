@@ -28,16 +28,14 @@
   }
  },
  "jflp": {
-  "commits": 128,
+  "commits": 156,
   "languages": {
-   "Python": 1244985,
-   "HTML": 79095,
-   "JavaScript": 47728,
-   "CSS": 27288,
-   "PowerShell": 2326,
-   "Shell": 1327,
-   "Java": 1292,
-   "Batchfile": 162
+   "Java": 322717,
+   "JavaScript": 53938,
+   "Python": 44724,
+   "CSS": 14712,
+   "Shell": 4949,
+   "HTML": 802
   }
  },
  "clawdesk": {
@@ -90,6 +88,17 @@
    "GDShader": 1607
   }
  },
+ "proxio": {
+  "commits": 35,
+  "languages": {
+   "JavaScript": 650782,
+   "TypeScript": 601241,
+   "HTML": 113675,
+   "CSS": 22378,
+   "Batchfile": 16064,
+   "Shell": 14821
+  }
+ },
  "icndy": {
   "commits": 20,
   "languages": {
@@ -111,17 +120,6 @@
   "languages": {
    "TypeScript": 31229,
    "JavaScript": 614
-  }
- },
- "proxio": {
-  "commits": 35,
-  "languages": {
-   "JavaScript": 650782,
-   "TypeScript": 601241,
-   "HTML": 113675,
-   "CSS": 22378,
-   "Batchfile": 16064,
-   "Shell": 14821
   }
  }
 }
