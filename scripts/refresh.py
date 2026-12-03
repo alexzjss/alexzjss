@@ -16,6 +16,7 @@ REPOS = {
     "dasiboard": "dasiboard-omg", "sampanav": "SampaNav", "engrama": "engrama", "jflp": "jflp",
     "clawdesk": "clawdesk", "virtualjrpg": "virtualJRPG", "constela": "constela", "acha-promocoes": "acha-promocoes", "modaloop": "modaloop", "vat": "vat",
     "proxio": "proxio", "icndy": "ICNDY", "website": "website", "eco-fruta": "eco-fruta",
+    "digall": "digAll",
 }
 OUT = Path(__file__).resolve().parent / "data.json"
 

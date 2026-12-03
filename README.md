@@ -22,17 +22,21 @@
 <p align="center"><a href="https://github.com/alexzjss/acha-promocoes"><img src="assets/card-acha-promocoes.svg" width="49.9%" alt="acha-promocoes"></a><a href="https://github.com/alexzjss/website"><img src="assets/card-website.svg" width="49.9%" alt="website"></a></p>
 
 <details>
-<summary><img src="assets/sec-more.svg" width="100%" alt="$ ls -a ~/projects/more [+4]"></summary>
+<summary><img src="assets/sec-more.svg" width="100%" alt="$ ls -a ~/projects/more [+5]"></summary>
 <br>
 
 <p align="center"><a href="https://github.com/alexzjss/modaloop"><img src="assets/card-modaloop.svg" width="49.9%" alt="modaloop"></a><a href="https://github.com/alexzjss/vat"><img src="assets/card-vat.svg" width="49.9%" alt="vat"></a></p>
 
-<p align="center"><a href="https://github.com/alexzjss/ICNDY"><img src="assets/card-icndy.svg" width="49.9%" alt="icndy"></a><a href="https://github.com/alexzjss/eco-fruta"><img src="assets/card-eco-fruta.svg" width="49.9%" alt="eco-fruta"></a></p>
+<p align="center"><a href="https://github.com/alexzjss/ICNDY"><img src="assets/card-icndy.svg" width="32.9%" alt="icndy"></a><a href="https://github.com/alexzjss/eco-fruta"><img src="assets/card-eco-fruta.svg" width="34.0%" alt="eco-fruta"></a><a href="https://github.com/alexzjss/digAll"><img src="assets/card-digall.svg" width="32.9%" alt="digall"></a></p>
 
 </details>
 <!-- cards:end -->
 
 <p align="center"><sub>live: <a href="https://dasiboard.vercel.app/">DaSIboard</a> · <a href="https://sampanav.vercel.app">SampaNav</a> · <a href="https://alexjsz.vercel.app/">website</a> · <a href="https://eco-fruta.vercel.app">eco-fruta</a> · <a href="https://github.com/alexzjss/clawdesk/releases/latest">Clawdesk (installer)</a> · <a href="https://github.com/alexzjss/constela/releases/latest">Constela (APK)</a> · <a href="https://github.com/alexzjss?tab=repositories">all repos</a></sub></p>
+
+<p align="center"><sub>digAll · prints completos do MVP (celular 390×844, dados simulados) · <a href="https://github.com/alexzjss/digAll">repositório</a></sub></p>
+
+<p align="center"><a href="https://github.com/alexzjss/digAll"><img src="assets/shots/digall/01-inicio.jpg" width="24%" alt="digAll: início, digest do dia"></a><a href="https://github.com/alexzjss/digAll"><img src="assets/shots/digall/02-noticias.jpg" width="24%" alt="digAll: feed de notícias"></a><a href="https://github.com/alexzjss/digAll"><img src="assets/shots/digall/03-curtidos.jpg" width="24%" alt="digAll: curtidos"></a><a href="https://github.com/alexzjss/digAll"><img src="assets/shots/digall/04-perfil.jpg" width="24%" alt="digAll: perfil"></a></p>
 
 <img src="assets/sec-research.svg" width="100%" alt="$ cat research.log">
 

@@ -41,6 +41,8 @@ SHOTS = {
     "website": (SRC / "website.webp", (0, 100, 1440, 473), THIRD, SHORT),
     # hero of the live site: headline and the basket illustration
     "eco-fruta": (SRC / "ecofruta.webp", (100, 150, 1310, 646), HALF, TALL),
+    # the four phone screens of the MVP (Início, Notícias, Curtidos, Perfil), side by side, with simulated data
+    "digall": (SRC / "digall.webp", None, THIRD, SHORT),
 }
 
 # slug: (list of (phone screenshot, top offset in source px), strip width, strip height, background): phone screens

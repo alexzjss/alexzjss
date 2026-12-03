@@ -121,5 +121,14 @@
    "TypeScript": 31229,
    "JavaScript": 614
   }
+ },
+ "digall": {
+  "commits": 25,
+  "languages": {
+   "TypeScript": 98714,
+   "Python": 72452,
+   "CSS": 34049,
+   "JavaScript": 1384
+  }
  }
 }

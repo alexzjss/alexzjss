@@ -96,6 +96,12 @@ PROJECTS = {
         "Bilingual (PT/EN) static portfolio: experience timeline, project filters, research and résumé, with light/dark design tokens.",
         ["react", "ts", "vite", "css", "vercel"],
         "PT/EN · SPA · design tokens"),
+    "digall": (
+        "▸ WEB · PWA", "digAll",
+        "Personal content feed in a Reels/TikTok format (News, Papers, Videos, Books): a daily digest and a feed that learns from "
+        "your likes and dislikes. Free-tier stack: GitHub Actions, Supabase with pgvector and Vercel.",
+        ["ts", "nextjs", "py", "postgres", "githubactions", "vercel"],
+        "pgvector · embeddings · Web Push"),
     "eco-fruta": (
         "▸ WEB", "eco-fruta",
         "Virtual organic market in PT-BR: fruit, vegetable and greens catalog, producer profiles, cart and Mercado Pago checkout.",
@@ -106,7 +112,7 @@ PROJECTS = {
 # README rows, left to right, most important first: flagships two to a row, then the rest three to a row.
 # MORE is the collapsed block under the "ls -a ~/projects/more" button. Every row has one width per card, so the grid is uniform.
 LAYOUT = [["dasiboard", "clawdesk"], ["proxio", "engrama"], ["constela", "sampanav"], ["virtualjrpg", "jflp"], ["acha-promocoes", "website"]]
-MORE = [["modaloop", "vat"], ["icndy", "eco-fruta"]]
+MORE = [["modaloop", "vat"], ["icndy", "eco-fruta", "digall"]]
 ROW_WIDTH = {2: HALF, 3: THIRD}
 ROW_SHOT_H = {2: 160, 3: 130}      # strip heights, = TALL / SHORT of scripts/shots.py
 
