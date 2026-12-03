@@ -5,7 +5,7 @@
 Tech icons come from assets/icons/<name>.svg (downloaded from skillicons.dev, e.g.
 `curl -o assets/icons/py.svg "https://skillicons.dev/icons?i=py"`) and are embedded as data URIs,
 because an SVG loaded through <img> cannot reference external images.
-Edit PROJECTS to add or remove a card and LAYOUT / MORE to place it; the look comes from themes.py (all cards share one theme).
+Edit PROJECTS to add or remove a card and LAYOUT to place it; the look comes from themes.py (all cards share one theme).
 """
 import base64
 import json
@@ -109,10 +109,14 @@ PROJECTS = {
         "Zustand · Mercado Pago · Next.js 14"),
 }
 
-# README rows, left to right, most important first: flagships two to a row, then the rest three to a row.
-# MORE is the collapsed block under the "ls -a ~/projects/more" button. Every row has one width per card, so the grid is uniform.
-LAYOUT = [["dasiboard", "clawdesk"], ["proxio", "engrama"], ["constela", "sampanav"], ["virtualjrpg", "jflp"], ["acha-promocoes", "website", "digall"]]
-MORE = [["modaloop", "vat"], ["icndy", "eco-fruta"]]
+# README rows, top to bottom, every project visible. Flagships (★) two to a row; then the rest three to a row, grouped by kind:
+# games and research, web, mobile and bot. Every row has one width per card, so the grid is uniform.
+LAYOUT = [
+    ["dasiboard", "clawdesk"], ["proxio", "engrama"], ["constela", "sampanav"],
+    ["virtualjrpg", "vat", "jflp"],
+    ["website", "eco-fruta", "digall"],
+    ["icndy", "modaloop", "acha-promocoes"],
+]
 ROW_WIDTH = {2: HALF, 3: THIRD}
 ROW_SHOT_H = {2: 160, 3: 130}      # strip heights, = TALL / SHORT of scripts/shots.py
 
@@ -260,26 +264,11 @@ def card_rows(rows):
     return html
 
 
-# full-size MVP screens of digAll, under its card (assets/shots/digall/, from docs/screenshots of the digall repo)
-GALLERY = (
-    '<p align="center"><sub>digAll · prints completos do MVP (celular 390×844, dados simulados) · '
-    '<a href="https://github.com/alexzjss/digAll">repositório</a></sub></p>\n\n'
-    '<p align="center">'
-    + "".join(
-        f'<a href="https://github.com/alexzjss/digAll"><img src="assets/shots/digall/{f}.jpg" width="24%" alt="digAll: {alt}"></a>'
-        for f, alt in [("01-inicio", "início, digest do dia"), ("02-noticias", "feed de notícias"),
-                       ("03-curtidos", "curtidos"), ("04-perfil", "perfil")])
-    + '</p>'
-)
-
-
 def readme_block():
-    """The cards of the README: the visible grid, the screenshots of digAll and the collapsed `more` block. Replaced between the cards markers."""
-    n = sum(len(r) for r in MORE)
+    """The cards of the README: the legend and the project grid. Replaced between the cards markers."""
     grid = "\n\n".join(card_rows(LAYOUT))
-    more = "\n\n".join(card_rows(MORE))
-    return (f'<!-- cards:start -->\n<p align="center"><img src="assets/legend-projects.svg" alt="Legend: flagship, research, side builds"></p>\n\n{grid}\n\n{GALLERY}\n\n'
-            f'<details>\n<summary><img src="assets/sec-more.svg" width="100%" alt="$ ls -a ~/projects/more [+{n}]"></summary>\n<br>\n\n{more}\n\n</details>\n<!-- cards:end -->')
+    return (f'<!-- cards:start -->\n<p align="center"><img src="assets/legend-projects.svg" alt="Legend: flagship, research, side builds"></p>\n\n{grid}\n\n'
+            f'<!-- cards:end -->')
 
 
 if __name__ == "__main__":

@@ -2,13 +2,11 @@
 
     python3 scripts/sections.py
 
-Edit SECTIONS to add a section or move it to another theme (themes.py). `sec-more.svg` is the button of the collapsed
-"more projects" block: a window whose prompt is the command, plus a pill with the number of hidden cards.
+Edit SECTIONS to add a section or move it to another theme (themes.py).
 """
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from cards import MORE
 from chrome import MONO, TB, titlebar
 from themes import CATPPUCCIN, DRACULA, NORD, ROSE_PINE, SOLARIZED, TOKYO_NIGHT
 
@@ -25,7 +23,6 @@ SECTIONS = {
     "achievements":  ("grep -c win ~/.achievements", ROSE_PINE,   "zsh — ~"),
     "contributions": ("pacman ./contributions",      SOLARIZED,   "zsh — ~/contributions"),
 }
-CHAR_W = 9.6          # advance of the 16px monospace prompt
 
 
 def frame(cmd, T, title, extra, label):
@@ -50,24 +47,8 @@ def build(cmd, T, title):
     return frame(cmd, T, title, done + cursor(T, W - 24), f"$ {cmd}")
 
 
-def build_more():
-    """The open/close button of the collapsed block: the command, a hint and a pill with the hidden card count."""
-    T, cmd = TOKYO_NIGHT, "ls -a ~/projects/more"
-    n = sum(len(r) for r in MORE)
-    pill_w, pill_h = 112, 24
-    px, py = W - 16 - pill_w, TB + 7
-    hint = f'<text x="{px - 14}" y="{TB + 24}" text-anchor="end" fill="{T["dim"]}" style="font-size:12px;font-weight:500">click to toggle</text>'
-    pill = (f'<rect x="{px}" y="{py}" width="{pill_w}" height="{pill_h}" rx="{pill_h / 2}" fill="{T["accent"]}"/>'
-            f'<text x="{px + pill_w / 2}" y="{py + 16.5}" text-anchor="middle" fill="{T["surface"]}" style="font-size:13px;font-weight:700;fill:{T["surface"]}">+{n} more  ▾</text>')
-    return frame(cmd, T, "zsh — ~/projects/more", hint + pill + cursor(T, 16 + (len(cmd) + 2) * CHAR_W + 2),
-                 f"$ ls -a ~/projects/more [+{n}]: click to show or hide {n} more projects")
-
-
 if __name__ == "__main__":
     for slug, (cmd, T, title) in SECTIONS.items():
         path = OUT / f"sec-{slug}.svg"
         path.write_text(build(cmd, T, title), encoding="utf-8")
         print("wrote", path)
-    path = OUT / "sec-more.svg"
-    path.write_text(build_more(), encoding="utf-8")
-    print("wrote", path)
