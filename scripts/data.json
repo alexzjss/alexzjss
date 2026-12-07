@@ -49,13 +49,13 @@
   }
  },
  "virtualjrpg": {
-  "commits": 339,
+  "commits": 344,
   "languages": {
-   "JavaScript": 1934189,
-   "CSS": 24133,
-   "HTML": 10804,
-   "Shell": 1051,
-   "Batchfile": 997
+   "TypeScript": 2246155,
+   "CSS": 116320,
+   "Batchfile": 1134,
+   "Shell": 945,
+   "HTML": 696
   }
  },
  "constela": {
@@ -125,10 +125,10 @@
  "digall": {
   "commits": 25,
   "languages": {
-   "TypeScript": 98714,
-   "Python": 72452,
-   "CSS": 34049,
-   "JavaScript": 1384
+   "TypeScript": 164802,
+   "Python": 78264,
+   "CSS": 45435,
+   "JavaScript": 1485
   }
  }
 }
