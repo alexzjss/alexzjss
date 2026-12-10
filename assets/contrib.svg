@@ -362,6 +362,7 @@
 <rect x="258.0" y="350.0" width="10" height="10" rx="2" fill="#3178c6" fill-opacity="0.5" class="d" style="animation-delay:4.08s"/>
 <rect x="270.0" y="350.0" width="10" height="10" rx="2" fill="#21222c" fill-opacity="1" class="d" style="animation-delay:4.09s"/>
 <rect x="282.0" y="350.0" width="10" height="10" rx="2" fill="#21222c" fill-opacity="1" class="d" style="animation-delay:4.10s"/>
+<rect x="294.0" y="350.0" width="10" height="10" rx="2" fill="#21222c" fill-opacity="1" class="d" style="animation-delay:4.12s"/>
 <rect x="0.0" y="419" width="10" height="10" rx="2" fill="#3178c6"/><text x="16.0" y="428">typescript</text><rect x="164.0" y="419" width="10" height="10" rx="2" fill="#3572A5"/><text x="180.0" y="428">python</text><rect x="0.0" y="437" width="10" height="10" rx="2" fill="#355570"/><text x="16.0" y="446">gdscript</text><rect x="164.0" y="437" width="10" height="10" rx="2" fill="#b07219"/><text x="180.0" y="446">java</text><rect x="0.0" y="455" width="10" height="10" rx="2" fill="#f1e05a"/><text x="16.0" y="464">javascript</text><rect x="164.0" y="455" width="10" height="10" rx="2" fill="#e34c26"/><text x="180.0" y="464">html</text>
 <text x="0" y="494">total<tspan class="v" x="328" text-anchor="end">2214</tspan></text><text x="0" y="514">active days<tspan class="v" x="328" text-anchor="end">99</tspan></text><text x="0" y="534">best day<tspan class="v" x="328" text-anchor="end">104</tspan></text><text x="0" y="554">streak<tspan class="v" x="328" text-anchor="end">0d now · 11d best</tspan></text>
 </svg>
