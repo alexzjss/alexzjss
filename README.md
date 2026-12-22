@@ -1,70 +1,40 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="$ whoami — Alex Santana, software &amp; data engineer · Information Systems @ USP">
+<img src="assets/v2/hero.svg" width="100%" alt="Alex Santana — software, dados e IA que saem do papel. Sistemas de Informação na USP, São Paulo, Brasil.">
 
-<a href="https://www.linkedin.com/in/alex-jsz/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn: alex-jsz"></a>&nbsp;<a href="https://alexjsz.vercel.app/"><img src="assets/badge-portfolio.svg" height="34" alt="Portfolio: alexjsz.vercel.app"></a>&nbsp;<a href="mailto:benalex511@gmail.com"><img src="assets/badge-mail.svg" height="34" alt="Email: benalex511@gmail.com"></a>
+<a href="https://www.linkedin.com/in/alex-jsz/"><img src="assets/v2/badge-linkedin.svg" height="38" alt="LinkedIn: alex-jsz"></a>&nbsp;<a href="https://alexjsz.vercel.app/"><img src="assets/v2/badge-portfolio.svg" height="38" alt="Portfólio: alexjsz.vercel.app"></a>&nbsp;<a href="mailto:benalex511@gmail.com"><img src="assets/v2/badge-mail.svg" height="38" alt="Email: benalex511@gmail.com"></a>
 
 </div>
 
-<img src="assets/sec-projects.svg" width="100%" alt="$ ls -l ~/projects">
+<img src="assets/v2/section-work.svg" width="100%" alt="Projetos em destaque: agentes, produtos e sistemas de pesquisa">
 
-<!-- cards:start -->
-<p align="center"><img src="assets/legend-projects.svg" alt="Legend: flagship, research, side builds"></p>
+<p align="center"><a href="https://github.com/alexzjss/flyboard"><img src="assets/v2/card-flyboard.svg" width="49.4%" alt="Flyboard — agente local que usa o computador por voz ou texto"></a><a href="https://github.com/alexzjss/airken"><img src="assets/v2/card-airken.svg" width="49.4%" alt="airken — controle gestual do Windows com o celular como câmera"></a></p>
 
-<p align="center"><a href="https://github.com/alexzjss/dasiboard-omg"><img src="assets/card-dasiboard.svg" width="49.9%" alt="dasiboard"></a><a href="https://github.com/alexzjss/clawdesk"><img src="assets/card-clawdesk.svg" width="49.9%" alt="clawdesk"></a></p>
+<p align="center"><a href="https://github.com/alexzjss/digAll"><img src="assets/v2/card-digall.svg" width="49.4%" alt="digAll — feed pessoal adaptativo com digest diário"></a><a href="https://github.com/alexzjss/SampaNav"><img src="assets/v2/card-sampanav.svg" width="49.4%" alt="SampaNav — rotas em São Paulo equilibrando tempo e exposição a ocorrências"></a></p>
 
-<p align="center"><a href="https://github.com/alexzjss/proxio"><img src="assets/card-proxio.svg" width="49.9%" alt="proxio"></a><a href="https://github.com/alexzjss/engrama"><img src="assets/card-engrama.svg" width="49.9%" alt="engrama"></a></p>
+<p align="center"><a href="https://github.com/alexzjss/dasiboard-omg"><img src="assets/v2/card-dasiboard.svg" width="49.4%" alt="daSIboard — plataforma para estudantes de Sistemas de Informação da USP"></a><a href="https://github.com/alexzjss/jflp"><img src="assets/v2/card-jflp.svg" width="49.4%" alt="JFLP — localização de defeitos por espectro em Java"></a></p>
 
-<p align="center"><a href="https://github.com/alexzjss/constela"><img src="assets/card-constela.svg" width="49.9%" alt="constela"></a><a href="https://github.com/alexzjss/SampaNav"><img src="assets/card-sampanav.svg" width="49.9%" alt="sampanav"></a></p>
+<p align="center"><sub>também construí: <a href="https://github.com/alexzjss/clawdesk">Clawdesk</a> · <a href="https://github.com/alexzjss/engrama">Engrama</a> · <a href="https://github.com/alexzjss/virtualJRPG">virtualJRPG</a> · <a href="https://github.com/alexzjss/proxio">Próxio</a> · <a href="https://github.com/alexzjss/constela">Constela</a> · <a href="https://github.com/alexzjss?tab=repositories">todos os repositórios</a></sub></p>
 
-<p align="center"><a href="https://github.com/alexzjss/virtualJRPG"><img src="assets/card-virtualjrpg.svg" width="32.9%" alt="virtualjrpg"></a><a href="https://github.com/alexzjss/vat"><img src="assets/card-vat.svg" width="34.0%" alt="vat"></a><a href="https://github.com/alexzjss/jflp"><img src="assets/card-jflp.svg" width="32.9%" alt="jflp"></a></p>
+<img src="assets/v2/section-proof.svg" width="100%" alt="Provas: conquistas, pesquisa e comunidade">
 
-<p align="center"><a href="https://github.com/alexzjss/website"><img src="assets/card-website.svg" width="32.9%" alt="website"></a><a href="https://github.com/alexzjss/eco-fruta"><img src="assets/card-eco-fruta.svg" width="34.0%" alt="eco-fruta"></a><a href="https://github.com/alexzjss/digAll"><img src="assets/card-digall.svg" width="32.9%" alt="digall"></a></p>
+<p align="center"><a href="https://www.instagram.com/uspcodelab/"><img src="assets/v2/achievement-hackfools.svg" width="24.4%" alt="1º lugar — Hackfools 2026, USPCodeLab"></a><a href="https://www.instagram.com/p/DYkP8RnkaMo/?img_index=5"><img src="assets/v2/achievement-agents.svg" width="24.4%" alt="1º lugar — AI Agent Building Hackathon"></a><a href="https://www.instagram.com/p/DcwirCMmOkN/?img_index=2"><img src="assets/v2/achievement-ctf.svg" width="24.4%" alt="Campeão — Capture the Flag"></a><a href="https://premiacao.obmep.org.br/20obmep/verRelatorioPremiadosEstadualPorNivel-BA.3.do.htm"><img src="assets/v2/achievement-obmep.svg" width="24.4%" alt="Medalha de bronze — OBMEP 2025, premiação estadual BA"></a></p>
 
-<p align="center"><a href="https://github.com/alexzjss/ICNDY"><img src="assets/card-icndy.svg" width="32.9%" alt="icndy"></a><a href="https://github.com/alexzjss/modaloop"><img src="assets/card-modaloop.svg" width="34.0%" alt="modaloop"></a><a href="https://github.com/alexzjss/acha-promocoes"><img src="assets/card-acha-promocoes.svg" width="32.9%" alt="acha-promocoes"></a></p>
+<img src="assets/v2/now.svg" width="100%" alt="Papéis atuais: Claude Campus Ambassador, Backend Development Trainee, Undergraduate Researcher, Data and AI Researcher e IT Project Coordinator">
 
-<!-- cards:end -->
+> **Pesquisa SAEG · USP:** geração de dados para experimentação em testes e depuração de software — execuções do Bugs.jar, cobertura com Jaguar 2 e dados abertos para pesquisa em localização de defeitos.
 
-<p align="center"><sub>live: <a href="https://dasiboard.vercel.app/">DaSIboard</a> · <a href="https://sampanav.vercel.app">SampaNav</a> · <a href="https://alexjsz.vercel.app/">website</a> · <a href="https://eco-fruta.vercel.app">eco-fruta</a> · <a href="https://github.com/alexzjss/clawdesk/releases/latest">Clawdesk (installer)</a> · <a href="https://github.com/alexzjss/constela/releases/latest">Constela (APK)</a> · <a href="https://github.com/alexzjss?tab=repositories">all repos</a></sub></p>
+<img src="assets/v2/section-stack.svg" width="100%" alt="Caixa de ferramentas: as tecnologias por trás do trabalho">
 
-<img src="assets/sec-research.svg" width="100%" alt="$ cat research.log">
+<img src="assets/v2/stack.svg" width="100%" alt="Linguagens, IA e dados, produto, sistemas e qualidade">
 
-<img src="assets/card-research.svg" width="100%" alt="Data Generation for Software Testing &amp; Debugging Experimentation: SAEG, USP. Bugs.jar bugs, tests run on every faulty version, Jaguar 2 coverage, shared as an open dataset.">
+<img src="assets/v2/section-signal.svg" width="100%" alt="Sinal de contribuição: o grafo de commits em movimento">
 
-<p align="center"><sub><a href="https://uspdigital.usp.br/jupiterweb/beneficioBolsaUnificadaListar?codmnu=6684#">unified scholarship (PUB/USP)</a> · <a href="https://github.com/bugs-dot-jar/bugs-dot-jar">Bugs.jar dataset</a> · coverage data for fault-localization experiments, shared with the research community</sub></p>
-
-<img src="assets/sec-roles.svg" width="100%" alt="$ history | grep -i role">
-
-<!-- roles:start -->
-<img src="assets/roles.svg" width="100%" alt="Roles, newest first: 2026-10 Claude Campus Ambassador at THE·TEAM; 2026-09 Backend Development Trainee at Síntese Jr.; 2026-07 Undergraduate Researcher at SAEG · USP; 2026-05 Data &amp; AI Researcher at Hype — Data &amp; AI; 2026-03 IT Project Coordinator at DASI USP">
-
-<sub>also: PET-SI EACH-USP (scholar) · Each In The Shell (cybersecurity) · USPCodeLab Leste (web PM) · Conway USP (gamedev, design lead) · Semana de SI (organizing committee)</sub>
-<!-- roles:end -->
-
-<img src="assets/sec-stack.svg" width="100%" alt="$ tree --grow ~/stack">
-
-<table width="100%">
-<tr>
-<td align="center" width="40%">
-<img src="assets/contrib.svg" width="100%" alt="Contributions over the last 12 months, shown as twelve small calendars">
-</td>
-<td width="60%">
-<img src="assets/stack-v2.svg" width="100%" alt="Stack. Languages: Python, Java, TypeScript, JavaScript, C#, C++. Backend, data and AI: Node.js, FastAPI, PostgreSQL, Supabase, SQLite, Ollama; REST, WebSocket, OAuth, Web Push, Discord, igraph, H3, OSMnx, spiking nets, local LLMs. Frontend, mobile and tests: React and React Native, Next.js, Vite, Tailwind, Jest, Vitest; HTML, CSS, Expo, MapLibre, GUT. DevOps, build and research: Docker, Git, Linux, GitHub Actions, Vercel, Maven; Jaguar 2, JaCoCo, fault localization.">
-</td>
-</tr>
-</table>
-
-<img src="assets/sec-achievements.svg" width="100%" alt="$ grep -c win ~/.achievements">
-
-<p align="center"><a href="https://www.instagram.com/uspcodelab/"><img src="assets/achievement-hackfools.svg" width="24.3%" alt="Hackfools 2026, 1st place (USPCodeLab)"></a><a href="https://www.instagram.com/p/DYkP8RnkaMo/?img_index=5"><img src="assets/achievement-agents.svg" width="25.5%" alt="1st place, AI Agent Building Hackathon"></a><a href="https://www.instagram.com/p/DcwirCMmOkN/?img_index=2"><img src="assets/achievement-ctf.svg" width="25.5%" alt="Capture the Flag champion"></a><a href="https://premiacao.obmep.org.br/20obmep/verRelatorioPremiadosEstadualPorNivel-BA.3.do.htm"><img src="assets/achievement-obmep.svg" width="24.3%" alt="OBMEP 2025 state bronze medal, Bahia"></a></p>
-
-<img src="assets/sec-contributions.svg" width="100%" alt="$ pacman ./contributions">
-
-<img src="output/pacman.svg" width="100%" alt="Pac-Man eating alexzjss's contribution graph">
+<img src="output/pacman.svg" width="100%" alt="Pac-Man atravessando o grafo de contribuições de alexzjss">
 
 <div align="center">
 <br>
-<sub><code>$ exit</code></sub>
+<sub>aberto a colaborações em IA local, produtos de dados, pesquisa aplicada e software com impacto real</sub>
 <br><br>
-<a href="https://www.linkedin.com/in/alex-jsz/"><img src="assets/badge-linkedin.svg" height="28" alt="LinkedIn: alex-jsz"></a>&nbsp;<a href="https://alexjsz.vercel.app/"><img src="assets/badge-portfolio.svg" height="28" alt="Portfolio: alexjsz.vercel.app"></a>&nbsp;<a href="mailto:benalex511@gmail.com"><img src="assets/badge-mail.svg" height="28" alt="Email: benalex511@gmail.com"></a>
+<a href="https://www.linkedin.com/in/alex-jsz/"><img src="assets/v2/badge-linkedin.svg" height="32" alt="LinkedIn: alex-jsz"></a>&nbsp;<a href="https://alexjsz.vercel.app/"><img src="assets/v2/badge-portfolio.svg" height="32" alt="Portfólio: alexjsz.vercel.app"></a>&nbsp;<a href="mailto:benalex511@gmail.com"><img src="assets/v2/badge-mail.svg" height="32" alt="Email: benalex511@gmail.com"></a>
 </div>
