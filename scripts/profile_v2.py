@@ -194,8 +194,8 @@ def hero():
 {chips}
 <g transform="translate(812 232)">
 <rect x="0" y="0" width="316" height="82" rx="18" fill="{PANEL}" fill-opacity=".78" stroke="{BORDER}"/>
-<text x="24" y="34" class="stat" fill="{FG}">3×</text><text x="78" y="34" class="lab">hackathons / CTF vencidos</text>
-<text x="24" y="62" class="stat" fill="{CYAN}">USP</text><text x="78" y="62" class="lab">pesquisa + comunidade</text>
+<text x="24" y="34" class="stat" fill="{FG}">3×</text><text x="94" y="34" class="lab">hackathons / CTF vencidos</text>
+<text x="24" y="62" class="stat" fill="{CYAN}">USP</text><text x="94" y="62" class="lab">pesquisa + comunidade</text>
 </g>
 <rect x="1" y="1" width="1198" height="358" rx="28" fill="none" stroke="{BORDER}"/>
 </svg>'''
