@@ -20,13 +20,13 @@
 
 <p align="center"><a href="https://www.instagram.com/uspcodelab/"><img src="assets/v2/achievement-hackfools.svg" width="24.4%" alt="1º lugar — Hackfools 2026, USPCodeLab"></a><a href="https://www.instagram.com/p/DYkP8RnkaMo/?img_index=5"><img src="assets/v2/achievement-agents.svg" width="24.4%" alt="1º lugar — AI Agent Building Hackathon"></a><a href="https://www.instagram.com/p/DcwirCMmOkN/?img_index=2"><img src="assets/v2/achievement-ctf.svg" width="24.4%" alt="Campeão — Capture the Flag"></a><a href="https://premiacao.obmep.org.br/20obmep/verRelatorioPremiadosEstadualPorNivel-BA.3.do.htm"><img src="assets/v2/achievement-obmep.svg" width="24.4%" alt="Medalha de bronze — OBMEP 2025, premiação estadual BA"></a></p>
 
-<img src="assets/v2/now.svg" width="100%" alt="Papéis atuais: Claude Campus Ambassador, Backend Development Trainee, Undergraduate Researcher, Data and AI Researcher e IT Project Coordinator">
+<img src="assets/v2/now.svg" width="100%" alt="Papéis atuais: 2026-10 Claude Campus Ambassador na THE·TEAM; 2026-09 Backend Development Trainee na Síntese Jr.; 2026-07 Undergraduate Researcher no SAEG da USP; 2026-05 Data and AI Researcher na Hype — Data and AI; 2026-03 IT Project Coordinator no DASI USP. Também PET-SI EACH-USP, Each In The Shell, USPCodeLab Leste, Conway USP e Semana de SI.">
 
 > **Pesquisa SAEG · USP:** geração de dados para experimentação em testes e depuração de software — execuções do Bugs.jar, cobertura com Jaguar 2 e dados abertos para pesquisa em localização de defeitos.
 
 <img src="assets/v2/section-stack.svg" width="100%" alt="Caixa de ferramentas: as tecnologias por trás do trabalho">
 
-<img src="assets/v2/stack.svg" width="100%" alt="Linguagens, IA e dados, produto, sistemas e qualidade">
+<img src="assets/v2/stack.svg" width="100%" alt="Caixa de ferramentas. Linguagens: Python, TypeScript, Java, C#, JavaScript, C++ e Lua. IA e dados: LLMs locais, embeddings, pgvector, RAG, Whisper, MediaPipe e PostgreSQL. Produto: React, Next.js, React Native, FastAPI, Node.js, WPF e PWA. Sistemas: Docker, GitHub Actions, Vercel, Supabase, Linux, Maven e Vitest.">
 
 <img src="assets/v2/section-signal.svg" width="100%" alt="Sinal de contribuição: o grafo de commits em movimento">
 
